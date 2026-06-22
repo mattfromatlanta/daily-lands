@@ -1,0 +1,21 @@
+{
+  "id": "daily-lands",
+  "title": "Daily Lands (Circle of the Land)",
+  "description": "Automates the D&D 5e 2024 Circle of the Land Druid's daily land choice. After a Long Rest, prompts the Druid to choose a land (arid, polar, temperate, tropical) and adjusts the character automatically: prepares the level-gated Circle Spells, unprepares the previous land's spells, and swaps the Nature's Ward damage Resistance (level 10+). Matches the look and feel of the eladrin-species module.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "authors": [{ "name": "Matt from Atlanta" }],
+  "esmodules": ["scripts/daily-lands.js"],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": { "minimum": "5.0.0" }
+      }
+    ]
+  }
+}
